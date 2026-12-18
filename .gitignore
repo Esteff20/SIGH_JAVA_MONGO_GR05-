@@ -1,0 +1,11 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Salida de compilacion .NET
+[Bb]in/
+[Oo]bj/
+
+# Salida de compilacion Maven (los .jar del motor ya estan en ReportesJasper/motor)
+target/

@@ -1,0 +1,32 @@
+<%@ page pageEncoding="UTF-8" %>
+<%-- Encabezado comun. Con sesion iniciada muestra el menu principal (Inicio, Personal) y, en
+     Personal, la subpestaña Departamentos. Antes del include, cada pagina define menuActivo:
+     "inicio" o "departamentos". --%>
+<c:set var="ctxEnc" value="${pageContext.request.contextPath}" />
+<c:set var="grupoMenu" value="${menuActivo == 'departamentos' ? 'personal' : 'inicio'}" />
+<header class="encabezado">
+    <div class="logo">
+        <span class="logo-icono"><i class="bi bi-hospital" aria-hidden="true"></i></span>
+        <div>
+            <strong>SIGH</strong>
+            <small>Hospital General Monster Salud</small>
+        </div>
+    </div>
+    <c:if test="${not empty sessionScope.codigoUsuario}">
+        <nav class="menu" aria-label="Menú principal">
+            <a href="${ctxEnc}/inicio" class="${grupoMenu == 'inicio' ? 'activo' : ''}"><i class="bi bi-house" aria-hidden="true"></i> Inicio</a>
+            <a href="${ctxEnc}/departamentos" class="${grupoMenu == 'personal' ? 'activo' : ''}"><i class="bi bi-people" aria-hidden="true"></i> Personal</a>
+        </nav>
+        <div class="sesion">
+            <span class="usuario"><i class="bi bi-person-circle" aria-hidden="true"></i> <c:out value="${sessionScope.codigoUsuario}" /></span>
+            <form action="${ctxEnc}/logout" method="post">
+                <button type="submit" class="btn btn-sigh-claro"><i class="bi bi-box-arrow-right" aria-hidden="true"></i> Cerrar sesión</button>
+            </form>
+        </div>
+    </c:if>
+</header>
+<c:if test="${not empty sessionScope.codigoUsuario && grupoMenu == 'personal'}">
+    <nav class="subpestanas" aria-label="Personal">
+        <a href="${ctxEnc}/departamentos" class="${menuActivo == 'departamentos' ? 'activo' : ''}"><i class="bi bi-building" aria-hidden="true"></i> Departamentos</a>
+    </nav>
+</c:if>

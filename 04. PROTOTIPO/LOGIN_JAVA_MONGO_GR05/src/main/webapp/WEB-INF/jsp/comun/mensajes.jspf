@@ -1,0 +1,10 @@
+<%@ page pageEncoding="UTF-8" %>
+<%-- Aviso de error o de exito que deja el controlador (atributos "error" y "mensaje"). sigh.js lo muestra con SweetAlert2 --%>
+<c:choose>
+    <c:when test="${not empty error}">
+        <p id="mensaje" class="aviso aviso-error" role="alert" data-tipo="error" data-titulo="Atención"><c:out value="${error}" /></p>
+    </c:when>
+    <c:when test="${not empty mensaje}">
+        <p id="mensaje" class="aviso aviso-ok" role="status" data-tipo="success" data-titulo="Listo"><c:out value="${mensaje}" /></p>
+    </c:when>
+</c:choose>

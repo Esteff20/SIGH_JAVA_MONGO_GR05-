@@ -1,0 +1,26 @@
+==============================================================
+ SIGH_GR5 - Credenciales de prueba del LOGIN (MongoDB)
+==============================================================
+
+Contrasena de TODOS los usuarios:  Sigh2026*
+
+USUARIO            ESTADO      USO EN LAS PRUEBAS
+-----------------  ----------  -------------------------------------
+admin              ACTIVO      Acceso normal
+aconteron          ACTIVO      Acceso normal
+jdiaz              ACTIVO      Acceso normal
+epincha            ACTIVO      Acceso normal / recuperacion de clave
+prueba.bloqueo     ACTIVO      Se bloquea al 3er intento fallido
+usuario.inactivo   INACTIVO    Acceso denegado por estado
+
+==============================================================
+ Base de datos
+==============================================================
+Servidor MongoDB:   mongodb://localhost:27017 (sin usuario ni clave)
+Base de datos:      bd_sigh_gr5_mongo
+Colecciones:        estados, personas, usuarios, recuperaciones_password
+Script de carga:    03. BDD\01. SCRIPTS\sigh_login_mongo.js
+Aplicacion:         src/main/resources/application.properties (spring.mongodb.*)
+URL de la app:      http://localhost:8080/LOGIN_JAVA_MONGO_GR05
+Nota: es la misma base que usa SIGH_DOTNET_MONGO_GR05; las contrasenas
+PBKDF2 son compatibles entre la version Java y la version .NET.

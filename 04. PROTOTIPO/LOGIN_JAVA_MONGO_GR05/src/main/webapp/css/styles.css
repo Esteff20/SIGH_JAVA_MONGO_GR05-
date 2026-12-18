@@ -1,0 +1,1410 @@
+/* ===== SIGH - ESTILOS (tema celeste hospitalario) ===== */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+:root {
+    --celeste: #1fb6d9;
+    --celeste-oscuro: #0e7fa8;
+    --azul: #136f9b;
+    --celeste-claro: #e6f7fc;
+    --texto: #0f1e2e;
+    --gris: #5b6b7b;
+    --borde: #d9e6ee;
+    --blanco: #ffffff;
+    --rojo: #e05260;
+    --rojo-texto: #b3303d;
+    --verde: #1f9d6b;
+    --verde-texto: #14724d;
+    --sombra: 0 10px 30px rgba(14, 127, 168, 0.15);
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: "Poppins", Arial, sans-serif;
+    color: var(--texto);
+    background: linear-gradient(135deg, #ffffff 0%, #eaf8fd 45%, #c9eef9 100%) fixed;
+}
+
+/* ===== ENCABEZADO ===== */
+.encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 18px 6%;
+    background: var(--blanco);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-icono {
+    display: inline-flex;
+    flex: none;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    background: var(--celeste);
+    color: var(--blanco);
+    font-size: 22px;
+}
+
+.logo-grande {
+    width: 72px;
+    height: 72px;
+    border-radius: 16px;
+    font-size: 36px;
+}
+
+.logo strong {
+    display: block;
+    font-size: 20px;
+    line-height: 1.2;
+    color: var(--azul);
+}
+
+.logo small {
+    display: block;
+    font-size: 11px;
+    color: var(--gris);
+}
+
+/* ===== PORTADA ===== */
+.portada {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 6% 30px;
+}
+
+.etiqueta {
+    display: inline-block;
+    margin-bottom: 14px;
+    padding: 4px 14px;
+    border-radius: 4px;
+    background: var(--celeste-oscuro);
+    color: var(--blanco);
+    font-size: 14px;
+}
+
+.portada h1,
+.contenido h1 {
+    margin-bottom: 16px;
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 1.15;
+}
+
+.portada p {
+    max-width: 440px;
+    color: var(--gris);
+    line-height: 1.7;
+}
+
+/* ===== TARJETAS Y FORMULARIOS ===== */
+.tarjeta {
+    padding: 28px;
+    border-radius: 14px;
+    background: var(--blanco);
+    box-shadow: var(--sombra);
+}
+
+.tarjeta h1 {
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--azul);
+}
+
+.tarjeta h2 {
+    margin-bottom: 18px;
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--azul);
+}
+
+.formulario {
+    width: 100%;
+    max-width: 460px;
+    justify-self: end;
+}
+
+.formulario h2 {
+    margin-bottom: 6px;
+}
+
+.portada .ayuda {
+    margin-bottom: 18px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.form-label {
+    margin-bottom: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--gris);
+}
+
+.input-group-text {
+    border-color: var(--borde);
+    background: var(--celeste-claro);
+    color: var(--celeste-oscuro);
+}
+
+.form-control {
+    height: 46px;
+    border-color: var(--borde);
+    background: #f8fcfe;
+    font-size: 15px;
+}
+
+.form-control:focus {
+    border-color: var(--celeste);
+    background: var(--blanco);
+    box-shadow: 0 0 0 3px rgba(31, 182, 217, 0.2);
+}
+
+.enlace {
+    color: var(--celeste-oscuro);
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.enlace:hover {
+    color: var(--azul);
+    text-decoration: underline;
+}
+
+.enlace-centro {
+    display: block;
+    margin-top: 18px;
+    text-align: center;
+}
+
+/* ===== BOTONES ===== */
+.btn-sigh {
+    display: block;
+    width: 100%;
+    margin-top: 20px;
+    padding: 11px 26px;
+    border: none;
+    border-radius: 8px;
+    background: var(--celeste-oscuro);
+    color: var(--blanco);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.btn-sigh:hover,
+.btn-sigh:focus {
+    background: var(--azul);
+    color: var(--blanco);
+}
+
+/* Boton deshabilitado (por ejemplo, Guardar cargo sin departamentos) */
+.btn-sigh:disabled {
+    background: var(--celeste-oscuro);
+    color: var(--blanco);
+    opacity: 0.45;
+}
+
+.btn-sigh-claro {
+    border: 1px solid var(--azul);
+    border-radius: 8px;
+    background: var(--blanco);
+    color: var(--azul);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.btn-sigh-claro:hover,
+.btn-sigh-claro:focus {
+    background: var(--celeste-claro);
+    color: var(--azul);
+}
+
+/* ===== AVISOS ===== */
+.aviso {
+    margin-bottom: 18px;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.aviso-error,
+.portada .aviso-error {
+    border-left: 5px solid var(--rojo);
+    background: #fde8ea;
+    color: var(--rojo-texto);
+}
+
+.aviso-ok,
+.portada .aviso-ok {
+    border-left: 5px solid var(--verde);
+    background: #e3f7ee;
+    color: var(--verde-texto);
+}
+
+.portada .aviso {
+    max-width: none;
+    line-height: 1.5;
+}
+
+/* ===== ACCESO PERMITIDO ===== */
+.centro {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+}
+
+.centro .tarjeta {
+    width: 100%;
+    max-width: 420px;
+}
+
+/* ===== PANEL PRINCIPAL ===== */
+.contenido {
+    flex: 1;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 6%;
+}
+
+.contenido h1 {
+    font-size: 36px;
+}
+
+.contenido .tarjeta {
+    border-left: 5px solid var(--celeste);
+}
+
+.tarjeta h2 i {
+    color: var(--celeste-oscuro);
+}
+
+.datos {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 10px 24px;
+    margin: 0;
+}
+
+.datos dt {
+    font-weight: 400;
+    color: var(--gris);
+}
+
+.datos dd {
+    margin: 0;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+/* ===== MENU Y SESION (ENCABEZADO) ===== */
+.menu {
+    display: flex;
+    gap: 6px;
+}
+
+.menu a {
+    padding: 8px 14px;
+    border-radius: 8px;
+    color: var(--gris);
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    color: var(--azul);
+    background: var(--celeste-claro);
+}
+
+.menu a.activo {
+    color: var(--azul);
+    background: var(--celeste-claro);
+    font-weight: 600;
+}
+
+/* ===== SUBPESTAÑAS del grupo activo (Personal: Departamentos, Cargos, Empleados, Reportes;
+   Seguridad: Opciones por perfil, Usuarios por perfil). Las pestañas principales son el menu del encabezado. ===== */
+.subpestanas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    padding: 0 6%;
+    background: var(--blanco);
+    border-top: 1px solid var(--borde);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.subpestanas a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 12px 16px;
+    border-bottom: 3px solid transparent;
+    color: var(--gris);
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.subpestanas a:hover {
+    color: var(--azul);
+}
+
+.subpestanas a.activo {
+    border-bottom-color: var(--celeste-oscuro);
+    color: var(--azul);
+    font-weight: 600;
+}
+
+.sesion {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.sesion .usuario {
+    color: var(--gris);
+    font-size: 14px;
+}
+
+/* ===== LISTADOS Y FORMULARIOS DE LOS CRUD ===== */
+.btn-auto {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    width: auto;
+}
+
+.titulo-acciones {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.titulo-acciones h1 {
+    margin-bottom: 0;
+}
+
+.titulo-acciones .btn-sigh {
+    margin-top: 0;
+}
+
+.buscador {
+    margin-bottom: 20px;
+}
+
+.buscador .btn-sigh {
+    border-radius: 0 8px 8px 0;
+}
+
+.resultado-busqueda {
+    margin: 10px 0 0;
+    color: var(--gris);
+    font-size: 14px;
+}
+
+.tabla-sigh th {
+    color: var(--gris);
+    font-size: 13px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.tabla-sigh .vacio {
+    padding: 28px;
+    color: var(--gris);
+}
+
+.codigo {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 6px;
+    background: var(--celeste-claro);
+    color: var(--azul);
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.acciones {
+    display: inline-flex;
+    gap: 8px;
+}
+
+.acciones .btn {
+    white-space: nowrap;
+}
+
+.btn-eliminar {
+    border: 1px solid var(--rojo);
+    border-radius: 8px;
+    background: var(--blanco);
+    color: var(--rojo-texto);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.btn-eliminar:hover,
+.btn-eliminar:focus {
+    background: #fde8ea;
+    color: var(--rojo-texto);
+}
+
+.error-campo {
+    display: block;
+    min-height: 20px;
+    margin-top: 4px;
+    color: var(--rojo-texto);
+    font-size: 12px;
+}
+
+.contador {
+    margin-top: 4px;
+    color: var(--gris);
+    font-size: 12px;
+}
+
+.form-control[readonly] {
+    background: #eef3f6;
+    color: var(--gris);
+}
+
+.botones-form {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.botones-form .btn {
+    padding: 10px 22px;
+}
+
+.enlace-volver {
+    display: inline-block;
+    margin-top: 20px;
+}
+
+/* ===== MANTENIMIENTOS (vista: frmdepar, frmcargo, frmemp) ===== */
+.intro {
+    max-width: 760px;
+    margin-bottom: 22px;
+    color: var(--gris);
+    line-height: 1.6;
+}
+
+.mantenimiento {
+    margin-bottom: 26px;
+}
+
+.mantenimiento h2 {
+    margin-bottom: 4px;
+}
+
+.mantenimiento .ayuda {
+    margin-bottom: 16px;
+    color: var(--gris);
+    font-size: 13px;
+}
+
+.seccion-form {
+    margin: 18px 0 2px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--borde);
+    color: var(--celeste-oscuro);
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.form-select {
+    height: 46px;
+    border-color: var(--borde);
+    background-color: #f8fcfe;
+    font-size: 15px;
+}
+
+.form-select:focus {
+    border-color: var(--celeste);
+    box-shadow: 0 0 0 3px rgba(31, 182, 217, 0.2);
+}
+
+.form-select:disabled {
+    background-color: #eef3f6;
+    color: var(--gris);
+}
+
+.aviso a {
+    color: inherit;
+    font-weight: 600;
+}
+
+.tabla-sigh tr.fila-editando td {
+    background: var(--celeste-claro);
+}
+
+.etiqueta-retirado {
+    display: inline-block;
+    margin-left: 6px;
+    padding: 1px 8px;
+    border-radius: 6px;
+    background: #fde8ea;
+    color: var(--rojo-texto);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* ===== FOTO DEL EMPLEADO (frmemp): panel arriba a la derecha y avatar del listado ===== */
+.cabecera-empleado {
+    display: grid;
+    grid-template-columns: 1fr 170px;
+    gap: 18px 24px;
+    align-items: start;
+}
+
+.foto-empleado {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    text-align: center;
+}
+
+.foto-marco {
+    width: 140px;
+    height: 160px;
+    border: 2px dashed var(--borde);
+    border-radius: 14px;
+    background: #f8fcfe;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.foto-marco.is-invalid {
+    border-color: var(--rojo);
+}
+
+.foto-marco img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.foto-vacia {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    color: var(--gris);
+}
+
+.foto-vacia .bi {
+    font-size: 46px;
+    color: var(--celeste);
+}
+
+.foto-botones {
+    display: flex;
+    gap: 6px;
+}
+
+.foto-botones .btn {
+    margin: 0;
+}
+
+/* el input de archivo esta oculto: al llegar con Tab se resalta su boton */
+.foto-empleado:has(input[type="file"]:focus-visible) #etiquetaFoto {
+    outline: 2px solid var(--celeste);
+    outline-offset: 2px;
+}
+
+.foto-ayuda {
+    color: var(--gris);
+    font-size: 12px;
+}
+
+.celda-foto {
+    width: 56px;
+}
+
+.avatar-empleado {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--celeste-claro);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.avatar-iniciales {
+    background: var(--celeste-claro);
+    color: var(--celeste-oscuro);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+@media (max-width: 768px) {
+    .cabecera-empleado {
+        grid-template-columns: 1fr;
+    }
+
+    .foto-empleado {
+        order: -1;
+    }
+}
+
+/* ===== FICHA DE EMPLEADOS (frmemp): datos arriba a la izquierda, foto a la derecha,
+   pestañas con navegacion |< < > >| al costado y barra Nuevo / Listar / Actualizar / Borrar / Imprimir ===== */
+.ficha-titulo {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--borde);
+}
+
+.ficha-titulo h2 {
+    margin: 0;
+}
+
+.ficha-estado {
+    color: var(--gris);
+    font-size: 14px;
+}
+
+.ficha-empleado .cabecera-empleado {
+    grid-template-columns: minmax(0, 1fr) 200px;
+}
+
+.campos-cabecera {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    max-width: 640px;
+}
+
+.campo-fila {
+    display: grid;
+    grid-template-columns: 110px minmax(0, 1fr);
+    align-items: start;
+    gap: 12px;
+}
+
+.campo-fila .form-label {
+    margin: 0;
+    padding-top: 11px;
+}
+
+.campo-fila .error-campo {
+    min-height: 0;
+}
+
+.foto-titulo {
+    margin: 0;
+}
+
+.cuerpo-ficha {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: start;
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.panel-pestanas {
+    padding: 6px 18px 18px;
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+}
+
+.navegacion-registros {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 6px;
+}
+
+.navegacion-registros .btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    margin: 0;
+    padding: 0;
+    font-size: 18px;
+}
+
+.barra-acciones {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 24px;
+    padding-top: 18px;
+    border-top: 1px solid var(--borde);
+}
+
+.barra-acciones .btn,
+.barra-listado-botones .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+.barra-acciones .btn {
+    min-width: 130px;
+    margin: 0;
+}
+
+.barra-listado {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.barra-listado h2 {
+    margin: 0;
+    color: var(--azul);
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.barra-listado-botones {
+    display: flex;
+    gap: 10px;
+}
+
+.barra-listado-botones .btn {
+    width: auto;
+    margin: 0;
+    white-space: nowrap;
+}
+
+.solo-impresion {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .ficha-empleado .cabecera-empleado {
+        grid-template-columns: 1fr;
+    }
+
+    .campo-fila {
+        grid-template-columns: 1fr;
+        gap: 4px;
+    }
+
+    .campo-fila .form-label {
+        padding-top: 0;
+    }
+
+    .cuerpo-ficha {
+        grid-template-columns: 1fr;
+    }
+
+    .navegacion-registros {
+        flex-direction: row;
+        justify-content: center;
+    }
+}
+
+/* Imprimir: solo la ficha, con las tres pestañas una debajo de otra */
+@media print {
+    @page {
+        margin: 14mm;
+    }
+
+    body {
+        background: #fff !important;
+    }
+
+    .encabezado,
+    .subpestanas,
+    .pie,
+    .enlace-volver,
+    .barra-acciones,
+    .navegacion-registros,
+    .nav-interna,
+    .navegacion-pestanas,
+    .foto-botones,
+    #pane-listado,
+    #mensaje {
+        display: none !important;
+    }
+
+    .contenido,
+    .marco-pagina > .tab-content,
+    .tarjeta,
+    .panel-pestanas {
+        padding: 0 !important;
+        border: none !important;
+        box-shadow: none !important;
+        background: #fff !important;
+    }
+
+    .contenido-pestana > .tab-pane {
+        display: block !important;
+        opacity: 1 !important;
+        break-inside: avoid;
+    }
+
+    .solo-impresion {
+        display: block;
+        margin: 16px 0 8px;
+        padding-bottom: 4px;
+        border-bottom: 1px solid #9ab8d4;
+        color: #136f9b;
+        font-size: 15px;
+    }
+
+    .form-control,
+    .form-select {
+        border: 1px solid #c9d6df !important;
+        background: #fff !important;
+    }
+
+    .form-select {
+        background-image: none !important;
+    }
+
+    .foto-marco {
+        border-style: solid;
+    }
+
+    /* la hoja es mas angosta que 768 px: se mantiene el diseño de escritorio */
+    .ficha-empleado .cabecera-empleado {
+        grid-template-columns: minmax(0, 1fr) 150px !important;
+    }
+
+    .foto-empleado {
+        order: 0 !important;
+    }
+
+    .campo-fila {
+        grid-template-columns: 110px minmax(0, 1fr) !important;
+        gap: 12px !important;
+    }
+
+    .campo-fila .form-label {
+        padding-top: 8px !important;
+    }
+
+    .contenido-pestana .row > .col-md-4 {
+        flex: 0 0 auto;
+        width: 33.333%;
+    }
+
+    .contenido-pestana .row > .col-md-8 {
+        flex: 0 0 auto;
+        width: 66.666%;
+    }
+
+    .contenido-pestana .row > .col-md-12 {
+        flex: 0 0 auto;
+        width: 100%;
+    }
+
+    .error-campo:empty {
+        display: none !important;
+    }
+
+    .foto-marco {
+        width: 120px;
+        height: 140px;
+    }
+}
+
+/* ===== OPCIONES POR PERFIL (frmperfil: casillas de verificacion) ===== */
+.grupos-opciones {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 18px;
+}
+
+.grupo-opciones {
+    padding: 16px 18px;
+    border: 1px solid var(--borde);
+    border-radius: 10px;
+    background: #f8fcfe;
+}
+
+.grupo-opciones legend {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    float: none;
+    width: 100%;
+    margin-bottom: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--azul);
+}
+
+.marcar-todas {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--gris);
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.opcion-perfil {
+    margin-bottom: 8px;
+}
+
+.opcion-perfil .form-check-label {
+    cursor: pointer;
+}
+
+.form-check-input:checked {
+    border-color: var(--celeste-oscuro);
+    background-color: var(--celeste-oscuro);
+}
+
+.form-check-input:indeterminate {
+    border-color: var(--celeste);
+    background-color: var(--celeste);
+}
+
+.titulo-perfil {
+    margin-bottom: 6px;
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--azul);
+}
+
+.fecha-asignacion {
+    display: block;
+    color: var(--gris);
+    font-size: 12px;
+}
+
+/* ===== USUARIOS POR PERFIL (frmusuperfil): dos listas con botones ===== */
+.listas-dobles {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    gap: 18px;
+    align-items: center;
+}
+
+.lista-grupo .form-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* height: auto anula el alto fijo de .form-select: la lista crece con su atributo size */
+.lista-usuarios,
+.form-select.lista-usuarios {
+    width: 100%;
+    height: auto;
+    min-height: 360px;
+    padding: 8px;
+    background-image: none;
+}
+
+.lista-usuarios option {
+    padding: 6px 8px;
+    border-radius: 6px;
+}
+
+.lista-usuarios option:checked {
+    background: var(--celeste-claro);
+    color: var(--texto);
+}
+
+.lista-botones {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.lista-botones .btn {
+    min-width: 52px;
+}
+
+@media (max-width: 576px) {
+    .listas-dobles {
+        grid-template-columns: 1fr;
+    }
+
+    .lista-botones {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .lista-botones .bi-chevron-right,
+    .lista-botones .bi-chevron-double-right,
+    .lista-botones .bi-chevron-left,
+    .lista-botones .bi-chevron-double-left {
+        display: inline-block;
+        transform: rotate(90deg);
+    }
+}
+
+/* ===== REPORTES (frmreportes) ===== */
+.reporte-ficha {
+    height: 100%;
+    padding: 22px;
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    background: #f8fcfe;
+}
+
+.reporte-ficha h2 {
+    margin: 12px 0 6px;
+    font-size: 19px;
+    font-weight: 600;
+    color: var(--azul);
+}
+
+.reporte-icono {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+    background: var(--celeste);
+    color: var(--blanco);
+    font-size: 22px;
+}
+
+.reporte-incluye {
+    margin: 14px 0 18px;
+    padding: 0;
+    list-style: none;
+    font-size: 13px;
+    color: var(--texto);
+}
+
+.reporte-incluye li {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 6px;
+}
+
+.reporte-incluye i {
+    color: var(--verde);
+}
+
+.reporte-sinfiltro {
+    padding: 10px 12px;
+    border-radius: 8px;
+    background: var(--celeste-claro);
+    color: var(--celeste-oscuro);
+    font-size: 13px;
+}
+
+.reporte-botones {
+    display: grid;
+    gap: 10px;
+}
+
+.reporte-botones .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    margin-top: 0;
+    padding: 10px 16px;
+}
+
+.btn-excel {
+    border: 1px solid var(--verde);
+    border-radius: 8px;
+    background: var(--blanco);
+    color: var(--verde-texto);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.btn-excel:hover,
+.btn-excel:focus {
+    background: #e3f7ee;
+    color: var(--verde-texto);
+}
+
+.reporte-visor {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: 640px;
+    overflow: hidden;
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    background: var(--blanco);
+}
+
+.reporte-visor-barra {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 16px;
+    background: var(--azul);
+    color: var(--blanco);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.reporte-visor-barra small {
+    color: #cdeef8;
+    font-weight: 400;
+}
+
+.reporte-visor-cuerpo {
+    position: relative;
+    flex: 1;
+    background: #eef4f7;
+}
+
+.reporte-iframe {
+    display: none;
+    width: 100%;
+    height: 100%;
+    min-height: 600px;
+    border: 0;
+}
+
+.reporte-iframe.con-reporte {
+    display: block;
+}
+
+.visor-mensaje {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 24px;
+    color: var(--gris);
+    text-align: center;
+}
+
+.visor-mensaje > i {
+    color: var(--celeste);
+    font-size: 46px;
+}
+
+.visor-mensaje strong {
+    color: var(--azul);
+    font-size: 16px;
+}
+
+body.visor-vacio {
+    min-height: 100vh;
+    background: #eef4f7;
+}
+
+body.visor-vacio .visor-mensaje > i {
+    color: var(--rojo);
+}
+
+/* ===== PIE ===== */
+.pie {
+    margin: 0;
+    padding: 0 16px 24px;
+    color: var(--gris);
+    font-size: 12px;
+    text-align: center;
+}
+
+/* ===== MARCO DE PÁGINA (TabControl / TabPage) ===== */
+.marco-pagina {
+    margin-bottom: 10px;
+}
+
+.nav-sigh {
+    gap: 6px;
+    border-bottom: 2px solid var(--borde);
+}
+
+.nav-sigh .nav-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: -2px;
+    padding: 10px 18px;
+    border: 2px solid transparent;
+    border-radius: 10px 10px 0 0;
+    color: var(--gris);
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.nav-sigh .nav-link:hover,
+.nav-sigh .nav-link:focus-visible {
+    border-color: transparent;
+    background: var(--celeste-claro);
+    color: var(--celeste-oscuro);
+}
+
+.nav-sigh .nav-link.active {
+    border-color: var(--borde) var(--borde) var(--blanco);
+    background: var(--blanco);
+    color: var(--azul);
+    font-weight: 600;
+}
+
+/* El TabControl completo es una sola tarjeta: pestañas arriba, paneles dentro */
+.marco-pagina > .nav-sigh {
+    border-bottom: 0;
+}
+
+.marco-pagina > .tab-content {
+    padding: 28px;
+    border-left: 5px solid var(--celeste);
+    border-radius: 0 14px 14px 14px;
+    background: var(--blanco);
+    box-shadow: var(--sombra);
+}
+
+/* Dentro de un panel, las tarjetas y el buscador ya no necesitan su propio fondo */
+.marco-pagina .tab-pane > .tarjeta {
+    margin-bottom: 0;
+    padding: 0;
+    border-left: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.marco-pagina .tab-pane > .buscador {
+    margin-bottom: 18px;
+}
+
+/* Contador de registros en la pestaña del listado */
+.badge-pestana {
+    padding: 1px 9px;
+    border-radius: 10px;
+    background: var(--celeste-claro);
+    color: var(--celeste-oscuro);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.nav-sigh .nav-link.active .badge-pestana {
+    background: var(--celeste);
+    color: var(--blanco);
+}
+
+/* Pestaña con campos por corregir */
+.nav-sigh .nav-link.con-error {
+    color: var(--rojo-texto);
+}
+
+.indicador-error {
+    color: var(--rojo);
+    font-size: 14px;
+    line-height: 1;
+}
+
+/* Pestañas internas del formulario de empleados */
+.nav-interna {
+    margin-top: 24px;
+}
+
+.nav-interna .nav-link {
+    padding: 8px 14px;
+    font-size: 14px;
+}
+
+.contenido-pestana {
+    padding: 18px 2px 4px;
+}
+
+.navegacion-pestanas {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.navegacion-pestanas .btn {
+    width: auto;
+    font-size: 14px;
+}
+
+/* ===== CELULAR ===== */
+@media (max-width: 800px) {
+    .portada {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        padding: 28px 16px;
+    }
+
+    .portada h1,
+    .contenido h1 {
+        font-size: 32px;
+    }
+
+    .formulario {
+        max-width: none;
+        justify-self: stretch;
+    }
+
+    .encabezado {
+        padding: 14px 16px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+    }
+
+    .contenido {
+        padding: 28px 16px;
+    }
+
+    .acciones {
+        flex-direction: column;
+    }
+
+    .nav-sigh .nav-link {
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+
+    .marco-pagina > .tab-content {
+        padding: 20px 16px;
+    }
+}
